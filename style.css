@@ -1,0 +1,265 @@
+/* 
+
+  Description: Tea Cozy External Project - part of the Code Academy Flex Box course
+  Author: David Beastall
+
+*/
+/* Imported style sheets */
+/* @import "variables";
+@import "theme";
+*/
+/* Variables */
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: black;
+  color: seashell;
+  opacity: 0.9;
+  font-family: Helvetica, Arial, Verdana, sans-serif;
+  font-size: 22px;
+  color: seashell;
+  text-align: center;
+}
+
+.h1 {
+  font-size: 22px;
+}
+
+.container {
+  /* background: red; */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.clear {
+  clear: both;
+}
+
+.flex {
+  display: flex;
+}
+
+.hidden {
+  display: none;
+}
+
+.main {
+  padding-top: 69px; /* Accounts for height of navigation */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  background: rgba(0, 0, 0, 0.9);
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+  min-height: 69px;
+  box-sizing: border-box;
+  border-bottom: 1px solid seashell;
+  opacity: 0.9;
+  padding: 0 10px;
+}
+.header #logo {
+  /*position: absolute;
+  	left: 0;*/
+  float: left;
+  height: 50px;
+  margin-top: 10px;
+  /* margin: 10px; */
+}
+.header #logo img {
+  max-height: 50px;
+}
+
+/* Navigation */
+.primary-nav {
+  height: 100%;
+  float: right;
+  /* vertical-align: middle; */
+}
+.primary-nav .flex {
+  /*justify-content: space-around;*/
+}
+.primary-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.primary-nav li {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+}
+.primary-nav a {
+  color: seashell;
+  text-decoration: underline;
+  vertical-align: middle;
+  line-height: 69px;
+  display: inline-block;
+  height: 100%;
+  padding: 0 10px; /* horizontal separtation */
+}
+.primary-nav a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+/* Mission Block */
+.mission-block {
+  background: url("./img/img-mission-background.jpg") no-repeat 50% 0;
+  opacity: 0.8;
+  display: flex;
+  width: 100%;
+  min-height: 700px;
+  max-height: 700px;
+  overflow: hidden;
+  align-content: center;
+  align-items: center;
+}
+.mission-block .mission-statement {
+  margin: 0 auto;
+  width: 100%;
+}
+.mission-block .mission-statement .sash {
+  background: black;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.mission-block .mission-statement h2, .mission-block .mission-statement h4 {
+  margin: 0;
+}
+.mission-block .mission-statement h2 {
+  /* color: lime; - css reloader test */
+  margin: 0 0 10px 0;
+}
+.mission-block .mission-statement .marketing-strap {
+  text-transform: capitalize;
+}
+
+/* Tea Choices */
+.featured-tea-block {
+  padding: 40px 0;
+}
+
+.tea-selection {
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  opacity: 0.9;
+}
+.tea-selection .container {
+  max-width: 1000px;
+}
+.tea-selection li { /* This is a flex item */
+  flex-basis: 300px;
+  margin: 0 0 40px 0;
+  padding: 0;
+}
+.tea-selection img {
+  max-width: 100%;
+}
+.tea-selection figure {
+  height: 200px;
+  margin: 0;
+  padding: 0 10px;
+}
+.tea-selection figcaption {
+  margin: 0;
+  padding: 0 0;
+}
+
+/* Locations */
+.locations-block {
+  background: url("img/img-locations-background.jpg") no-repeat 0 0;
+  /* background-size: 1200px auto; */
+  opacity: 0.9;
+  max-width: 1200px;
+  height: 570px; /* 500px according to the spec, but it clips the image short */
+  position: relative;
+  margin: 0 auto;
+  padding: 100px 0 0 0;
+  box-sizing: border-box;
+}
+.locations-block h2 {
+  margin: 15px 0;
+  padding: 0;
+}
+.locations-block h3 {
+  margin: 0;
+  padding: 0;
+}
+.locations-block .flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: row wrap;
+}
+.locations-block .locality { /* Flex item */
+  background: black;
+  opacity: 1;
+  margin: 20px;
+  padding: 20px;
+  flex-basis: 300px;
+  /* min-height: 250px; */
+  box-sizing: border-box;
+  /* min-height: 330px; */
+  /* flex-basis: 300px; */
+  text-align: center;
+}
+.locations-block .locality:hover {
+  color: white;
+  /* opacity: 1; */
+}
+.locations-block .locality ul {
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  align-items: center;
+  /* flex-wrap: wrap; */
+}
+.locations-block .locality ul li { /* Flex item */
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  flex-basis: 100%;
+  align-items: center;
+}
+
+/* Footer */
+.footer {
+  opacity: 0.9;
+  max-height: 200px;
+  padding: 20px 20px;
+}
+.footer h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0 0 0.5em 0;
+}
+.footer h4 {
+  margin: 0;
+}
+
+.copyright-notice {
+  text-align: left;
+  padding: 20px;
+}
+
+/*# sourceMappingURL=style.css.map */
